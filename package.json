@@ -4,7 +4,7 @@
     "node-fetch": "^3.3.0",
     "react-alert": "^7.0.3",
     "react-icons": "^4.6.0",
-    "react-router-dom": "^6.4.3"
+    "react-router-dom": "^6.30.3"
   },
   "devDependencies": {
     "electron": "^22.0.0"
