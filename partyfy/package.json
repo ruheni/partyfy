@@ -32,7 +32,7 @@
     "concurrently": "^7.6.0",
     "cors": "^2.8.5",
     "dotenv": "^16.0.3",
-    "express": "^4.18.2",
+    "express": "^4.22.1",
     "express-jwt": "^8.0",
     "helmet": "^6.0.1",
     "highlight.js": "^11.7.0",
